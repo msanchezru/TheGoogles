@@ -34,7 +34,7 @@ public class IdentifyFish : MonoBehaviour
             if (fishIdentifier != null)
             {
                 _lastFishSeenTime = Time.time;
-                _crosshair.color = Color.green;
+                _crosshair.color = new Color(0.149f, 0.588f, 0.753f); //2696C0
                 _informationPanels.SetActive(true);
 
                 FishData fishData = fishIdentifier.GetFishData();
@@ -47,9 +47,9 @@ public class IdentifyFish : MonoBehaviour
             }
         }
         Debug.Log("No fish in sight");
-        _crosshair.color = Color.blue;
+        _crosshair.color = new Color(0.094f, 0.243f, 0.475f); //183E79
 
-        if (_currentFishData != null && Time.time - _lastFishSeenTime > 3f)
+        if (_currentFishData != null && Time.time - _lastFishSeenTime > 5f)
         {
             DeactivateText();
         }

@@ -378,8 +378,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Project\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 942.4
-    y: 475.6
+    x: 943.4
+    y: 24
     width: 301.19995
     height: 294.4
   m_SerializedDataModeController:
@@ -430,12 +430,11 @@ MonoBehaviour:
       m_Data: 77998
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 47526
-    - m_Data: 47888
+    - m_Data: 48010
     m_RenameOverlay:
       m_UserAcceptedRename: 0
-      m_Name: _Scripts
-      m_OriginalName: _Scripts
+      m_Name: 
+      m_OriginalName: 
       m_EditFieldRect:
         serializedVersion: 2
         x: 0
@@ -443,10 +442,10 @@ MonoBehaviour:
         width: 0
         height: 0
       m_UserData:
-        m_Data: 47888
+        m_Data: 0
       m_IsWaitingForDelay: 0
       m_IsRenaming: 0
-      m_OriginalEventType: 0
+      m_OriginalEventType: 11
       m_IsRenamingFilename: 1
       m_TrimLeadingAndTrailingWhitespace: 0
       m_ClientGUIView: {fileID: 13}
@@ -462,7 +461,9 @@ MonoBehaviour:
     m_SelectedIDs: []
     m_LastClickedID:
       m_Data: 0
-    m_ExpandedIDs: []
+    m_ExpandedIDs:
+    - m_Data: 0
+    - m_Data: 48010
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -545,7 +546,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 42
+    y: 0
     width: 1536
     height: 36
   m_SerializedDataModeController:
@@ -885,7 +886,7 @@ MonoBehaviour:
       y: 21
       width: 934
       height: 350.6
-    m_Scale: {x: 0.81157404, y: 0.8115741}
+    m_Scale: {x: 0.8115741, y: 0.8115741}
     m_Translation: {x: 466.99997, y: 175.3}
     m_MarginLeft: 0
     m_MarginRight: 0
@@ -899,7 +900,7 @@ MonoBehaviour:
       height: 432
     m_MinimalGUI: 1
   m_defaultScale: 0.8115741
-  m_LastWindowPixelSize: {x: 2335, y: 929}
+  m_LastWindowPixelSize: {x: 934, y: 371.6}
   m_ClearInEditMode: 1
   m_NoCameraWarning: 1
   m_LowResolutionForAspectRatios: 01000000000000000000
@@ -928,7 +929,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 78
+    y: 24
     width: 308.6
     height: 371.6
   m_SerializedDataModeController:
@@ -947,10 +948,9 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs:
-      - m_Data: -33130
+      m_SelectedIDs: []
       m_LastClickedID:
-        m_Data: -33130
+        m_Data: 0
       m_ExpandedIDs:
       - m_Data: -29730
       - m_Data: -8272
@@ -1003,8 +1003,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 309.6
-    y: 78
+    x: 310.6
+    y: 24
     width: 934
     height: 371.6
   m_SerializedDataModeController:
@@ -1719,7 +1719,7 @@ MonoBehaviour:
     m_FarClip: 10000
     m_DynamicClip: 1
     m_OcclusionCulling: 0
-  m_LastSceneViewRotation: {x: 0.047442265, y: -0.9495978, z: 0.17692882, w: 0.2545683}
+  m_LastSceneViewRotation: {x: -0.08717229, y: 0.89959055, z: -0.21045254, w: -0.3726226}
   m_LastSceneViewOrtho: 0
   m_Viewpoint:
     m_SceneView: {fileID: 19}
@@ -1812,7 +1812,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 475.6
+    y: 24
     width: 941.4
     height: 294.4
   m_SerializedDataModeController:
@@ -1863,15 +1863,7 @@ MonoBehaviour:
       m_Data: 49404
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 47526
-    - m_Data: 47528
-    - m_Data: 47530
-    - m_Data: 47532
-    - m_Data: 47534
-    - m_Data: 47536
-    - m_Data: 47538
-    - m_Data: 47896
-    - m_Data: 47904
+    - m_Data: 48010
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1904,13 +1896,7 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 47526
-    - m_Data: 47528
-    - m_Data: 47530
-    - m_Data: 47532
-    - m_Data: 47534
-    - m_Data: 47536
-    - m_Data: 47538
+    - m_Data: 48010
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -2041,8 +2027,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1245.6
-    y: 78
+    x: 1246.6
+    y: 24
     width: 289.40002
     height: 692
   m_SerializedDataModeController:
