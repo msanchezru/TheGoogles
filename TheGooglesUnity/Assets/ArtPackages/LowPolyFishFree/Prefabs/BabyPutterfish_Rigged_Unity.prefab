@@ -64,6 +64,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BabyPutterfish_Rigged_Unity
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9e48f0ba611a6104787191cca3776a5f, type: 3}
+      propertyPath: m_TagString
+      value: Fish
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -71,6 +75,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9e48f0ba611a6104787191cca3776a5f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6457678617527882602}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9e48f0ba611a6104787191cca3776a5f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6299456754844226239}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9e48f0ba611a6104787191cca3776a5f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3670347077660496271}
   m_SourcePrefab: {fileID: 100100000, guid: 9e48f0ba611a6104787191cca3776a5f, type: 3}
 --- !u!1 &1351650055856586730 stripped
 GameObject:
@@ -93,3 +103,37 @@ MonoBehaviour:
   speed: 1
   turnSpeed: 180
   stoppingDistance: 0.1
+--- !u!114 &6299456754844226239
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1351650055856586730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b7c325858555694e8eff1c7f572fb12, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FishIdentifier
+  fishData: {fileID: 11400000, guid: c913943a7f945d14886f6a53a014252c, type: 2}
+--- !u!65 &3670347077660496271
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1351650055856586730}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5, y: 0.5, z: 0.5}
+  m_Center: {x: 0, y: 0, z: 0}

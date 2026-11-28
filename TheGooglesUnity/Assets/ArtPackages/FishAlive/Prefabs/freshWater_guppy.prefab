@@ -52,6 +52,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: freshWater_guppy
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 207f7e244d83f7149bd86fd34d7e4166, type: 3}
+      propertyPath: m_TagString
+      value: Fish
+      objectReference: {fileID: 0}
     - target: {fileID: 5866666021909216657, guid: 207f7e244d83f7149bd86fd34d7e4166, type: 3}
       propertyPath: m_Controller
       value: 
@@ -65,11 +69,11 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7150198845460820333, guid: 207f7e244d83f7149bd86fd34d7e4166, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: c2f5d4e24ec003b449f50c8cc0b0498a, type: 2}
     - target: {fileID: 7150198845460820333, guid: 207f7e244d83f7149bd86fd34d7e4166, type: 3}
-      propertyPath: m_Materials.Array.data[1]
+      propertyPath: 'm_Materials.Array.data[1]'
       value: 
       objectReference: {fileID: 2100000, guid: c2f5d4e24ec003b449f50c8cc0b0498a, type: 2}
     m_RemovedComponents: []
@@ -79,6 +83,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 207f7e244d83f7149bd86fd34d7e4166, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3270957785964087377}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 207f7e244d83f7149bd86fd34d7e4166, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -6002400272203457647}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 207f7e244d83f7149bd86fd34d7e4166, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -2384298309806023818}
   m_SourcePrefab: {fileID: 100100000, guid: 207f7e244d83f7149bd86fd34d7e4166, type: 3}
 --- !u!1 &3793146743532390487 stripped
 GameObject:
@@ -106,3 +116,37 @@ MonoBehaviour:
   _autoMotion: 1
   _avoidanceEnabled: 0
   finalAcceleration: 1
+--- !u!114 &-6002400272203457647
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3793146743532390487}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b7c325858555694e8eff1c7f572fb12, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FishIdentifier
+  fishData: {fileID: 11400000, guid: 64e9a34123e5218458459a0c5d9d512d, type: 2}
+--- !u!65 &-2384298309806023818
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3793146743532390487}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.1, y: 0.10131346, z: 0.1}
+  m_Center: {x: 0, y: 0.0006567221, z: 0}

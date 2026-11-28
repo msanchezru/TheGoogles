@@ -64,8 +64,57 @@ PrefabInstance:
       propertyPath: m_Name
       value: Starfish_Rigged_Unity
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cf77de83973ad7d4fae2696224e9c874, type: 3}
+      propertyPath: m_TagString
+      value: Fish
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cf77de83973ad7d4fae2696224e9c874, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7904539226454711288}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cf77de83973ad7d4fae2696224e9c874, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4891644963795950791}
   m_SourcePrefab: {fileID: 100100000, guid: cf77de83973ad7d4fae2696224e9c874, type: 3}
+--- !u!1 &1150117868527129503 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: cf77de83973ad7d4fae2696224e9c874, type: 3}
+  m_PrefabInstance: {fileID: 231763627205373646}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7904539226454711288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1150117868527129503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b7c325858555694e8eff1c7f572fb12, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FishIdentifier
+  fishData: {fileID: 11400000, guid: cd136d1307c0932439660f8693ccdcc7, type: 2}
+--- !u!65 &4891644963795950791
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1150117868527129503}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5, y: 0.5, z: 0.5}
+  m_Center: {x: 0, y: 0, z: 0}

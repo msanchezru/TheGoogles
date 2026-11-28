@@ -64,8 +64,57 @@ PrefabInstance:
       propertyPath: m_Name
       value: Crab_Rigged_Unity
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 5ac9d2b01e6df834d9e0ed08a5d2582e, type: 3}
+      propertyPath: m_TagString
+      value: Fish
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5ac9d2b01e6df834d9e0ed08a5d2582e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -7838578009014403954}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5ac9d2b01e6df834d9e0ed08a5d2582e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -749684882886372563}
   m_SourcePrefab: {fileID: 100100000, guid: 5ac9d2b01e6df834d9e0ed08a5d2582e, type: 3}
+--- !u!1 &4311302325218288144 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 5ac9d2b01e6df834d9e0ed08a5d2582e, type: 3}
+  m_PrefabInstance: {fileID: 3969284593399275329}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-7838578009014403954
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4311302325218288144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b7c325858555694e8eff1c7f572fb12, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FishIdentifier
+  fishData: {fileID: 11400000, guid: d5681fcc6d82d414695d6b326395770a, type: 2}
+--- !u!65 &-749684882886372563
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4311302325218288144}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5, y: 0.5, z: 0.5}
+  m_Center: {x: 0, y: 0, z: 0}

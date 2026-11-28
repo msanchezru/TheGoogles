@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58a9e5a0df98ce6459535725a11ead5c, type: 3}
+  m_Name: Rounded Shell
+  m_EditorClassIdentifier: Assembly-CSharp::FishData
+  fishName: Rounded Shell (Gastropod shell)
+  fishDescription: 'This rounded shell comes from a marine gastropod, but its original
+    species cannot be reliably identified from its shape alone. Empty shells are
+    an important resource in marine ecosystems: hermit crabs, for example, use abandoned
+    snail shells as portable homes. As they grow, they must find larger shells to
+    move into.'

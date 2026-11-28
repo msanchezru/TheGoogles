@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58a9e5a0df98ce6459535725a11ead5c, type: 3}
+  m_Name: Starfish
+  m_EditorClassIdentifier: Assembly-CSharp::FishData
+  fishName: Starfish (Echinaster sepositus)
+  fishDescription: Sea stars are not fish but echinoderms, closely related to sea
+    urchins and sea cucumbers. Many species can regenerate lost arms, and some can
+    even grow an entirely new body from a single arm if part of the central disc
+    remains. They use tiny tube feet to move and capture prey.
